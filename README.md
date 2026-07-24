@@ -108,3 +108,11 @@ These days, many libraries have digital scholarship departments or librarians. T
 
 - [REESOURCES. Rethinking Eastern Europe](https://edu.lvivcenter.org/en/)
 - [Blavatnik Archive](https://www.blavatnikarchive.org/)
+
+## Resource Management
+
+[XMIND](https://xmind.com/) is software for brainstorming and outlining. You can build an outline or start to sketch some ideas onto a 'page' and then drag things around to easily reorder them.
+
+[Zotero](https://www.zotero.org/) is software to help you manage your research sources and notes. You can create tags and search through all your notes. You can download a tool for your browser to quickly save bibliographic information about a book, article, website, or video in the software. It will automatically generate bibliographies for your project and with a tool for Word, you can have it format notes as you go quickly and easily.
+
+[Tropy](https://tropy.org/) is software for managing research photographs. You can annotate your photos and create collections and tags to make it easier to sort through research information stored in photo form.
